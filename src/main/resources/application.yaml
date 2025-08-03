@@ -1,0 +1,30 @@
+
+
+#  neu ton tai ca hai se chon yaml
+
+spring:
+  application:
+    name: store
+  datasource:
+    url: jdbc:mysql://localhost:3306/store_db?createDatabaseIfNotExist=true
+    username: root
+    password: An198205
+
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+    database: mysql
+#    database-platform: org.
+
+
+stripe:
+  apiUrl: https://api.stripe.com
+  timeout: 1000
+  enable: true
+  supported-currencies: USD,EUR,BGP
+paymentGateway: paypal
+mail:
+  host: http://smtp.gmail.com
+  port: 8008
